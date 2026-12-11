@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Minute capture</title
+  ><style>
+    body {
+      font: 15px system-ui;
+      color: #192047;
+      width: 300px;
+      padding: 12px;
+    }
+    label,
+    p {
+      display: block;
+      line-height: 1.5;
+    }
+    input[type="text"] {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 9px;
+    }
+    button {
+      border: 0;
+      padding: 10px;
+      margin: 6px 0;
+      background: #343c91;
+      color: white;
+      border-radius: 6px;
+    }
+    button:disabled {
+      opacity: 0.5;
+    }
+    p {
+      overflow-wrap: anywhere;
+    }
+  </style>
+  <h2>Meet tab capture</h2>
+  <label
+    >Session pairing code<input id="code" type="text" autocomplete="off"
+  /></label>
+  <p>
+    <label
+      ><input id="consent" type="checkbox" /> Participants have been informed
+      and consented to transcription.</label
+    >
+  </p>
+  <button id="start">Start capture</button>
+  <button id="stop">Stop capture</button>
+  <p id="status" role="status"></p>
+  <script src="popup.js"></script>
+</html>
